@@ -52,7 +52,6 @@ The [Releases](https://github.com/unpins/xz/releases) page has standalone binari
 ## Build notes
 
 - **Multicall:** one `xz` binary that also runs `unxz`/`xzcat`/`lzma`/`unlzma`/`lzcat` and the `xzdec`/`lzmadec`/`lzmainfo` helpers (`unpin install xz` creates the command names).
-- **Windows:** `xz.exe` targets the mingw-w64 runtime.
 - **Man pages:** the shipped-command pages are embedded; read with `unpin man xz`.
 - **Tests:** xz's test suite runs on native builds (0 failures under
   static-musl) and is skipped on cross targets the build host can't execute.
